@@ -3,10 +3,12 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use App\Models\User;
 use App\Models\Service;
 use App\Models\Course;
 use App\Models\Resource;
 use Carbon\Carbon;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -17,6 +19,12 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
+        // Utilisateurs
+        User::firstOrCreate(['email' => 'soudays@gmail.com'], ['name' => 'Soudays', 'password' => Hash::make('root123')]);
+        User::firstOrCreate(['email' => 'sorelle@gmail.com'], ['name' => 'Sorelle', 'password' => Hash::make('root123')]);
+        User::firstOrCreate(['email' => 'ahmed@gmail.com'], ['name' => 'Ahmed', 'password' => Hash::make('root123')]);
+        User::firstOrCreate(['email' => 'keumezeu@gmail.com'], ['name' => 'Keumezeu', 'password' => Hash::make('root123')]);
+
         // Services - Reconversion
         Service::create([
             'name' => 'Bilan de compétences',

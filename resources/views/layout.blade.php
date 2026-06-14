@@ -197,8 +197,9 @@
                     <a href="{{ route('services.index') }}" class="nav-link {{ request()->routeIs('services*')  ? 'active':'' }}">Services</a>
                     <a href="{{ route('courses.index') }}"  class="nav-link {{ request()->routeIs('courses*')   ? 'active':'' }}">Formations</a>
                     <a href="{{ route('resources.index') }}" class="nav-link {{ request()->routeIs('resources*') ? 'active':'' }}">Ressources</a>
+                    <a href="{{ route('how-it-works') }}"   class="nav-link {{ request()->routeIs('how-it-works') ? 'active':'' }}">Comment ça marche</a>
+                    <a href="{{ route('faq') }}"            class="nav-link {{ request()->routeIs('faq')         ? 'active':'' }}">FAQ</a>
                     <a href="{{ route('about') }}"          class="nav-link {{ request()->routeIs('about')      ? 'active':'' }}">À propos</a>
-                    <a href="{{ route('contact') }}"        class="nav-link {{ request()->routeIs('contact')    ? 'active':'' }}">Contact</a>
                 </div>
 
                 {{-- Auth --}}
@@ -230,7 +231,7 @@
         {{-- Mobile menu --}}
         <div id="mobile-menu" class="border-t border-white/10 bg-slate-900">
             <div class="px-4 py-4 space-y-1">
-                @foreach([['home','Accueil'],['services.index','Services'],['courses.index','Formations'],['resources.index','Ressources'],['about','À propos'],['contact','Contact']] as [$r,$l])
+                @foreach([['home','Accueil'],['services.index','Services'],['courses.index','Formations'],['resources.index','Ressources'],['how-it-works','Comment ça marche'],['faq','FAQ'],['about','À propos'],['contact','Contact']] as [$r,$l])
                 <a href="{{ route($r) }}" class="block text-slate-300 hover:text-white hover:bg-white/5 px-3 py-2.5 rounded-lg text-sm font-medium transition">{{ $l }}</a>
                 @endforeach
                 <div class="pt-3 border-t border-white/10 space-y-2">

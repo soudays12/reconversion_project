@@ -22,6 +22,8 @@ use App\Http\Controllers\ResourceController;
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/about', [HomeController::class, 'aboutUs'])->name('about');
 Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
+Route::get('/faq', [HomeController::class, 'faq'])->name('faq');
+Route::get('/comment-ca-marche', [HomeController::class, 'howItWorks'])->name('how-it-works');
 
 // Services Routes
 Route::get('/services', [ServiceController::class, 'index'])->name('services.index');
